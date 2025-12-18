@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+     <div class="site-header main-color">
+            <div class="container d-flex justify-content-between">
+                <a class=" fs-6 d-flex justify-content-start align-items-center " href="/">
+                    <img src="https://routeweather.netlify.app/images/logo@2x.png" alt="" width="80px " class="p-3">
+                    <div>
+                        <h1 class="fs-5 text-white">Weather</h1>
+                        <p class="text-white">tagline goes here</p>
+                    </div>
+                </a>
+
+
+                <div class="main-navigation">
+                    <ul class="myList d-flex align-items-center justify-content-center pt-3">
+                        <li class="list-item active-list-item"><a href="/">Home</a></li>
+                        <li class="list-item"><a href="#">News</a></li>
+                        <li class="list-item"><a href="#">Live cameras</a></li>
+                        <li class="list-item"><a href="#">Photos</a></li>
+                        <li class="list-item"><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+
+    <div class="site-content">
+
+       
+        <div class="container px-3 py-5 text-center ">
+            <div class="search-bar position-relative">
+                <input type="text" placeholder="Find your Location ..." id="search"
+                    class="w-100 mx-auto  rounded-4 p-3 mb-4 text-white main-color ">
+               
+            </div>
+
+            <div class="row g-0">
+
+                <div class="col-3 rounded-3 m-0 sec-color ms-5">
+
+                    <div id="today-date"
+                        class="d-flex justify-content-between py-2 px-3 main-color rounded-start text-white">
+                        <p class="my-auto" id="today-dayName">Sunday</p>
+                        <span>
+                            <span class="my-auto" id="today-dayNumber">11</span>
+                            <span class="my-auto" id="today-month">June</span>
+                        </span>
+                    </div>
+
+                    <div id="today-content" class=" p-3 text-white">
+                        <p id="today-location">Cairo</p>
+
+                        <div>
+                           <div> 
+                            <span class="fw-bolder fs-1">
+                                <span id="today-temp">50</span>
+                                <span><sup>o</sup>c</span>
+                            </span> 
+                        </div>
+                            <img id="today-cond-img" src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="">
+                            <p id="today-cond-text">Sunny</p>
+
+                            <div>
+                                <div class="d-flex text-white p-3 justify-content-center">
+
+                                    <div class="d-flex me-3">
+                                        <img src="https://routeweather.netlify.app/images/icon-umberella@2x.png" alt="" width="20px" height="20px">
+                                        <p id="humidity" class="ps-2" >humidity</p>
+                                    </div>
+
+                                      <div class="d-flex me-3">
+                                        <img src="https://routeweather.netlify.app/images/icon-wind@2x.png" alt="" width="20px" height="20px">
+                                        <p id="wind" class="ps-2" >18km/h</p>
+                                    </div>
+
+                                      <div class="d-flex me-3">
+                                        <img src="	https://routeweather.netlify.app/images/icon-compass@2x.png" alt="" width="20px" height="20px">
+                                        <p id="wind-direction" class="ps-2" >East</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-3 rounded-3 m-0 sec-color ms-5">
+                     <div
+                        class=" py-2 px-3 main-color text-white">
+                        <p class="my-auto other-day" >Monday</p>
+                    </div>
+
+                    <div class="otherDays-cond  d-flex flex-column align-items-center justify-content-between pt-5">
+                      <div> 
+                            <span class="fw-bolder fs-4 text-white">
+                                <span class="otherDay-min-temp">38</span>
+                                <span><sup>o</sup>c</span>
+                            </span> 
+                        </div>
+                         <div> 
+                            <span class=" fs-6 text-white">
+                                <span class="otherDay-max-temp">70</span>
+                                <span><sup>o</sup>c</span>
+                            </span> 
+                        </div>
+                        <img class="otherDay-cond-img" src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="">
+
+
+                    <p class="otherDay-cond-text text-white">Sunny</p>
+
+                    </div>
+                     
+                </div>
+
+
+                  <div class="col-3 rounded-3 m-0 sec-color ms-5">
+                     <div
+                        class="other-date py-2 px-3 main-color text-white">
+                        <p class="my-auto other-day">tuesday</p>
+                    </div>
+
+                    <div class="otherDays-cond  d-flex flex-column align-items-center justify-content-between pt-5">
+                      
+                      <div> 
+                            <span class="fw-bolder fs-4 text-white">
+                                <span class="otherDay-min-temp">38</span>
+                                <span><sup>o</sup>c</span>
+                            </span> 
+                        </div>
+                         <div> 
+                            <span class=" fs-6 text-white">
+                                <span class="otherDay-max-temp">70</span>
+                                <span><sup>o</sup>c</span>
+                            </span> 
+                        </div>
+                          <img class="otherDay-cond-img" src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="">
+
+
+                    <p class="otherDay-cond-text text-white">Sunny</p>
+
+                    </div>
+                     
+                    
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
